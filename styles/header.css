@@ -1,6 +1,6 @@
 .site-header {
-    background: #35424a;
-    color: white;
+    background: #25566d;
+    color: black;
     padding: 1rem 0;
 }
 
@@ -32,5 +32,5 @@
 }
 
 .main-nav a:hover, .main-nav a.active {
-    color: #e8491d;
+    color: purple;
 }
